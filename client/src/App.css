@@ -1,0 +1,16 @@
+@import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;600&display=swap");
+:root { --blue:#1f4fd1; --ink:#172033; --muted:#5b657a; --line:#dde1e9; --bg:#f7f8fa; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--ink); font:15px/1.5 "IBM Plex Sans",system-ui,sans-serif; }
+.app { max-width:900px; margin:auto; padding:24px 16px; }
+header { display:flex; flex-wrap:wrap; justify-content:space-between; gap:12px; border-bottom:1px solid var(--line); }
+h1 { font-size:1.4rem; margin:0 0 12px; } h2 { font-size:1.05rem; margin:28px 0 10px; }
+button,input,select,textarea { font:inherit; color:inherit; }
+nav button { background:none; border:0; border-bottom:3px solid transparent; padding:8px 14px; cursor:pointer; }
+nav [aria-current] { border-color:var(--blue); font-weight:600; }
+input[type=search],select,textarea,.btn { background:#fff; border:1px solid var(--line); border-radius:6px; padding:8px 12px; }
+.btn { cursor:pointer; margin:0 8px 8px 0; }
+.muted,small { color:var(--muted); } ul { list-style:none; padding:0; }
+a { color:var(--blue); } input[type=checkbox] { accent-color:var(--blue); width:17px; height:17px; }
+:focus-visible { outline:2px solid var(--blue); outline-offset:2px; }
+@media (prefers-reduced-motion:reduce) { * { animation:none!important; transition:none!important; } }
